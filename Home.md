@@ -35,15 +35,16 @@
 Cada integrante del grupo tendra que buscar la información de lo que se le asigne a continuación.
 
 <ul>
-    <li> buscará información sobre Rust.</li>
-    <li> buscará la base de datos a utilizar.</li>
-    <li> buscará información sobre TypeScript.</li>
-    <li> buscará información sobre REACT.</li>
-    <li> realizar un resumen del código dado en el github de forma base.</li>
+    <li> Richard buscará información sobre Rust.</li>
+    <li> Omayma buscará la base de datos a utilizar.</li>
+    <li> Ikram buscará información sobre TypeScript.</li>
+    <li> Enol buscará información sobre REACT.</li>
+    <li> Luis realizar un resumen del código dado en el github de forma base.</li>
 </ul>
 
 # Trabajo realizado en clase:
 <ol>
-<li></li>
-<li></li>
+<li>Discutir que parte se encargar cada uno de buscar información.</li>
+<li>Redacción de las actas.</li>
+<li>Realización de las issues.</li>
 </ol>
