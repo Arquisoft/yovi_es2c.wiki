@@ -1,9 +1,12 @@
-# Fecha de la reunión: 02/02/2026
+# 📅 Reunión 1
+
+## 🗓️ Fecha de la reunión: 02/02/2026
+
 <table role="table">
 <thead>
 <tr>
-<th align="center">Desarrolladores</th>
-<th align="center">UO</th>
+<th align="center">👤 Desarrolladores</th>
+<th align="center">📧 UO</th>
 </tr>
 </thead>
 <tbody>
@@ -16,7 +19,7 @@
 <td align="center"><a href="mailto:UO300838@uniovi.es">UO300838@uniovi.es</a></td>
 </tr>
 <tr>
-<td align="center">Richard Robin Roque del Rio</td>
+<td align="center">Richard Robin Roque del Río</td>
 <td align="center"><a href="mailto:UO302698@uniovi.es">UO302698@uniovi.es</a></td>
 </tr>
 <tr>
@@ -30,21 +33,28 @@
 </tbody>
 </table>
 
-## Tareas:
-### Próxima sesión:
-Cada integrante del grupo tendra que buscar la información de lo que se le asigne a continuación.
+---
+
+## 🛠️ Tareas
+
+### ⏭️ Próxima sesión
+Cada integrante del grupo deberá buscar la información correspondiente al tema asignado.
 
 <ul>
-    <li> Richard buscará información sobre Rust.</li>
-    <li> Omayma buscará la base de datos a utilizar.</li>
-    <li> Ikram buscará información sobre TypeScript.</li>
-    <li> Enol buscará información sobre REACT.</li>
-    <li> Luis realizar un resumen del código dado en el github de forma base.</li>
+    <li><strong>Richard</strong> → Investigación sobre <strong>Rust</strong>.</li>
+    <li><strong>Omayma</strong> → Investigación sobre la <strong>base de datos</strong> a utilizar.</li>
+    <li><strong>Ikram</strong> → Investigación sobre <strong>TypeScript</strong>.</li>
+    <li><strong>Enol</strong> → Investigación sobre <strong>React</strong>.</li>
+    <li><strong>Luis</strong> → Resumen del <strong>código base</strong> proporcionado en GitHub.</li>
 </ul>
 
-# Trabajo realizado en clase:
+
+---
+
+## Trabajo realizado en clase
+
 <ol>
-<li>Discutir que parte se encargar cada uno de buscar información.</li>
-<li>Redacción de las actas.</li>
-<li>Realización de las issues.</li>
+<li>💬 Discusión sobre el reparto de tareas y responsabilidades.</li>
+<li>📝 Redacción de las actas de la reunión.</li>
+<li>📌 Creación y organización de las <em>issues</em> del proyecto.</li>
 </ol>
