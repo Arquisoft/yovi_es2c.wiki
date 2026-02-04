@@ -35,9 +35,9 @@
 
 ---
 
-## 🛠️ Tareas
+## Tareas
 
-### ⏭️ Próxima sesión
+### Próxima sesión
 Cada integrante del grupo deberá buscar la información correspondiente al tema asignado.
 
 <ul>
@@ -54,7 +54,7 @@ Cada integrante del grupo deberá buscar la información correspondiente al tema
 ## Trabajo realizado en clase
 
 <ol>
-<li>💬 Discusión sobre el reparto de tareas y responsabilidades.</li>
-<li>📝 Redacción de las actas de la reunión.</li>
-<li>📌 Creación y organización de las <em>issues</em> del proyecto.</li>
+<li>Discusión sobre el reparto de tareas y responsabilidades.</li>
+<li>Redacción de las actas de la reunión.</li>
+<li>Creación y organización de las <em>issues</em> del proyecto.</li>
 </ol>
