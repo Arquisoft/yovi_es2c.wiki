@@ -18,7 +18,6 @@
   <a href="#juego">🎮 Juego</a>
   <a href="#coordenadas">📐 Coordenadas</a>
   <a href="#formato">💾 Formato</a>
-  <a href="#logica">⚙️ Lógica</a>
   <a href="#api">🌐 API</a>
 </nav>
 
