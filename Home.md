@@ -20,11 +20,11 @@ Luis José Remuñán Ovies | UO299630@uniovi.es
 <li><a href="https://claude.ai/chat/Home">🏠 Home</a></li>
 <li>📅 <strong>Reuniones</strong>
 <ul>
-<li><a href="https://claude.ai/chat/Reunion-1">Reunión 1</a></li>
-<li><a href="https://claude.ai/chat/Reunion-2">Reunión 2</a></li>
-<li><a href="https://claude.ai/chat/Reunion-3">Reunión 3</a></li>
-<li><a href="https://claude.ai/chat/Reunion-4">Reunión 4</a></li>
-<li><a href="https://claude.ai/chat/Reunion-5">Reunión 5</a></li>
+<li><a>Reunión 1</a></li>
+<li><a>Reunión 2</a></li>
+<li><a>Reunión 3</a></li>
+<li><a>Reunión 4</a></li>
+<li><a>Reunión 5</a></li>
 </ul>
 </li>
 </ul>
