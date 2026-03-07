@@ -27,6 +27,7 @@ Luis José Remuñán Ovies | UO299630@uniovi.es
 <li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-5">Reunión 5</a></li>
 </ul>
 </li>
+<li><a href="/Arquisoft/yovi_es2c/wiki/Glosario">📖 Glosario</a></li>
 </ul>
 <hr>
 <blockquote>
