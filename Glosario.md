@@ -1,14 +1,8 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Glosario – Proyecto Y</title>
-</head>
 <body>
 
 <header>
-  <p class="eyebrow">Proyecto Y · Wiki</p>
   <h1>📖 Glosario</h1>
   <p>Definición de los términos clave del proyecto. Su objetivo es garantizar que todo el equipo comparta el mismo vocabulario técnico y de dominio.</p>
 </header>
