@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>🏠 Wiki del Proyecto Y</h1>
+<html><head></head><body><h1>🏠 Wiki del Proyecto Y</h1>
 <p>Bienvenido a la wiki oficial del equipo. Aquí encontrarás toda la documentación del proyecto, incluyendo las actas de reuniones, decisiones técnicas y el seguimiento del trabajo.</p>
 <hr>
 <h2>👥 Equipo de desarrollo</h2>
@@ -20,17 +20,17 @@ Luis José Remuñán Ovies | UO299630@uniovi.es
 <li><a href="/Arquisoft/yovi_es2c/wiki">🏠 Home</a></li>
 <li>📅 <strong>Reuniones</strong>
 <ul>
-<li><a>Reunión 1</a></li>
-<li><a>Reunión 2</a></li>
-<li><a>Reunión 3</a></li>
-<li><a>Reunión 4</a></li>
-<li><a>Reunión 5</a></li>
+<li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-1">Reunión 1</a></li>
+<li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-2">Reunión 2</a></li>
+<li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-3">Reunión 3</a></li>
+<li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-4">Reunión 4</a></li>
+<li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-5">Reunión 5</a></li>
 </ul>
 </li>
 </ul>
 <hr>
 <blockquote>
-<p>📝 <em>Wiki mantenida por el equipo de desarrollo. Última actualización: marzo 2026.</em></p>
-</blockquote></body></html><!--EndFragment-->
+<p>📝 <em>Wiki mantenida por el equipo de desarrollo. Última actualización: 7 de marzo de 2026.</em></p>
+</blockquote></body></html>
 </body>
 </html>
