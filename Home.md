@@ -17,7 +17,7 @@ Luis José Remuñán Ovies | UO299630@uniovi.es
 <hr>
 <h2>📚 Contenido de la Wiki</h2>
 <ul>
-<li><a>🏠 Home</a></li>
+<li><a href="/wiki">🏠 Home</a></li>
 <li>📅 <strong>Reuniones</strong>
 <ul>
 <li><a>Reunión 1</a></li>
