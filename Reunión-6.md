@@ -1,6 +1,6 @@
 # 📅 Reunión 6
 
-## 🗓️ Fecha de la reunión: 02/03/2026
+## 🗓️ Fecha de la reunión: 09/03/2026
 
 <table role="table">
 <thead>
