@@ -1,4 +1,4 @@
-# 📅 Reunión 5
+# 📅 Reunión 6
 
 ## 🗓️ Fecha de la reunión: 02/03/2026
 
