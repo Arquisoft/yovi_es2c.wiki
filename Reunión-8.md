@@ -50,7 +50,7 @@
     <li><strong>Richard</strong> → Test frontend.</li>
     <li><strong>Omayma</strong> → Test E2E.</li>
     <li><strong>Ikram</strong> → Test E2E.</li>
-    <li><strong>Enol</strong> → .</li>
+    <li><strong>Enol</strong> → Vistas Ranking.</li>
     <li><strong>Luis</strong> → .</li>
 </ul>
 
