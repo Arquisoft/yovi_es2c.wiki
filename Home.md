@@ -1,71 +1,35 @@
-<html>
-  <body>
+# Wiki del Proyecto Y
 
-    <h1>Wiki del Proyecto Y</h1>
+Bienvenido a la wiki oficial del equipo. Aquí encontrarás toda la documentación del proyecto, incluyendo las actas de reuniones, decisiones técnicas y el seguimiento del trabajo.
 
-    <p>
-      Bienvenido a la wiki oficial del equipo. Aquí encontrarás toda la documentación del proyecto,
-      incluyendo las actas de reuniones, decisiones técnicas y el seguimiento del trabajo.
-    </p>
+---
 
-    <hr>
+## Equipo de desarrollo
 
-    <h2>Equipo de desarrollo</h2>
+| Desarrollador | Correo (UO) |
+|--------------|------------|
+| Ikram El Mabrouk Morhnane | UO301848@uniovi.es |
+| Omayma El Imami Gaada | UO300838@uniovi.es |
+| Richard Robin Roque del Río | UO302698@uniovi.es |
+| Enol Ruiz Barcala | UO300619@uniovi.es |
+| Luis José Remuñán Ovies | UO299630@uniovi.es |
 
-    <table border="1" cellpadding="6" cellspacing="0">
-      <tr>
-        <th>Desarrollador</th>
-        <th>Correo (UO)</th>
-      </tr>
-      <tr>
-        <td>Ikram El Mabrouk Morhnane</td>
-        <td>UO301848@uniovi.es</td>
-      </tr>
-      <tr>
-        <td>Omayma El Imami Gaada</td>
-        <td>UO300838@uniovi.es</td>
-      </tr>
-      <tr>
-        <td>Richard Robin Roque del Río</td>
-        <td>UO302698@uniovi.es</td>
-      </tr>
-      <tr>
-        <td>Enol Ruiz Barcala</td>
-        <td>UO300619@uniovi.es</td>
-      </tr>
-      <tr>
-        <td>Luis José Remuñán Ovies</td>
-        <td>UO299630@uniovi.es</td>
-      </tr>
-    </table>
+---
 
-    <hr>
+## Contenido de la Wiki
 
-    <h2>Contenido de la Wiki</h2>
+- [Home](/Arquisoft/yovi_es2c/wiki)
 
-    <ul>
-      <li><a href="/Arquisoft/yovi_es2c/wiki">Home</a></li>
-      <li>
-        <strong>Reuniones</strong>
-        <ul>
-          <li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-1">Reunión 1</a></li>
-          <li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-2">Reunión 2</a></li>
-          <li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-3">Reunión 3</a></li>
-          <li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-4">Reunión 4</a></li>
-          <li><a href="/Arquisoft/yovi_es2c/wiki/Reunión-5">Reunión 5</a></li>
-        </ul>
-      </li>
-      <li><a href="/Arquisoft/yovi_es2c/wiki/Glosario">Glosario</a></li>
-    </ul>
+- **Reuniones**
+  - [Reunión 1](/Arquisoft/yovi_es2c/wiki/Reunión-1)
+  - [Reunión 2](/Arquisoft/yovi_es2c/wiki/Reunión-2)
+  - [Reunión 3](/Arquisoft/yovi_es2c/wiki/Reunión-3)
+  - [Reunión 4](/Arquisoft/yovi_es2c/wiki/Reunión-4)
+  - [Reunión 5](/Arquisoft/yovi_es2c/wiki/Reunión-5)
 
-    <hr>
+- [Glosario](/Arquisoft/yovi_es2c/wiki/Glosario)
 
-    <p>
-      <em>
-        Wiki mantenida por el equipo de desarrollo.<br>
-        Última actualización: 7 de marzo de 2026.
-      </em>
-    </p>
+---
 
-  </body>
-</html>
+*Wiki mantenida por el equipo de desarrollo.*  
+*Última actualización: 7 de marzo de 2026.*
