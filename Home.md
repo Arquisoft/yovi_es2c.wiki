@@ -1,6 +1,46 @@
-# Wiki del Proyecto Y
+# YOVI ARENA
 
-Bienvenido a la wiki oficial del equipo. Aquí encontrarás toda la documentación del proyecto, incluyendo las actas de reuniones, decisiones técnicas y el seguimiento del trabajo.
+Juego de conexión en tablero triangular con partidas locales y contra IA. Esta wiki recoge el estado del proyecto, decisiones técnicas y actas.
+
+![YOVI Arena](assets/tri-billiard.svg)
+
+---
+
+## Accesos rápidos
+
+- [Guía rápida](#guía-rápida)
+- [Arquitectura](#arquitectura)
+- [Reuniones](#reuniones)
+- [Glosario](#glosario)
+
+---
+
+## Guía rápida
+
+1. Clona el repo y abre el proyecto.
+2. Arranca el backend (`gamey`) en modo server.
+3. Arranca el frontend (`webapp`) con Vite.
+
+Comandos de referencia:
+
+```bash
+# Backend
+cd gamey
+cargo run -- --mode server --port 4000
+
+# Frontend
+cd webapp
+npm run dev
+```
+
+---
+
+## Arquitectura
+
+- **Frontend**: Vite + React + MUI.
+- **Backend**: Rust (Gamey) con API HTTP para movimientos y bots.
+- **Usuarios**: servicio Node para gestión de usuarios y resultados.
+- **BD**: MongoDB (historial y métricas).
 
 ---
 
@@ -16,20 +56,21 @@ Bienvenido a la wiki oficial del equipo. Aquí encontrarás toda la documentaci�
 
 ---
 
-## Contenido de la Wiki
+## Reuniones
 
-- [Home](/Arquisoft/yovi_es2c/wiki)
-
-- **Reuniones**
-  - [Reunión 1](/Arquisoft/yovi_es2c/wiki/Reunión-1)
-  - [Reunión 2](/Arquisoft/yovi_es2c/wiki/Reunión-2)
-  - [Reunión 3](/Arquisoft/yovi_es2c/wiki/Reunión-3)
-  - [Reunión 4](/Arquisoft/yovi_es2c/wiki/Reunión-4)
-  - [Reunión 5](/Arquisoft/yovi_es2c/wiki/Reunión-5)
-
-- [Glosario](/Arquisoft/yovi_es2c/wiki/Glosario)
+- [Reunión 1](Reunión-1)
+- [Reunión 2](Reunión-2)
+- [Reunión 3](Reunión-3)
+- [Reunión 4](Reunión-4)
+- [Reunión 5](Reunión-5)
+- [Reunión 6](Reunión-6)
+- [Reunión 7](Reunión-7)
+- [Reunión 8](Reunión-8)
+- [Reunión 9](Reunion-9)
 
 ---
 
-*Wiki mantenida por el equipo de desarrollo.*  
-*Última actualización: 7 de marzo de 2026.*
+## Glosario
+
+- [Glosario](Glosario)
+
