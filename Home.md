@@ -2,7 +2,9 @@
 
 Juego de conexión en tablero triangular con partidas locales y contra IA. Esta wiki recoge el estado del proyecto, decisiones técnicas y actas.
 
-![YOVI Arena](assets/tri-billiard.svg)
+<p align="center">
+  <img src="assets/tri-billiard.svg" alt="YOVI Arena" width="360">
+</p>
 
 ---
 
@@ -73,4 +75,3 @@ npm run dev
 ## Glosario
 
 - [Glosario](Glosario)
-
