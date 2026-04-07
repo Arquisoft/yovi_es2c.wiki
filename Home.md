@@ -1,6 +1,9 @@
-# YOVI ARENA
+<h1 align="center">YOVI ARENA</h1>
 
-Juego de conexión en tablero triangular con partidas locales y contra IA. Esta wiki recoge el estado del proyecto, decisiones técnicas y actas.
+<p align="center">
+  Un juego de conexión en tablero triangular con partidas locales y contra IA.
+  Esta wiki reúne el estado del proyecto, las decisiones técnicas y las actas.
+</p>
 
 <p align="center">
   <img src="assets/tri-billiard.svg" alt="YOVI Arena" width="360">
