@@ -48,8 +48,8 @@
 ## Tareas
 <ul>
     <li><strong>Richard</strong> → Implementar la documentación en los documentos de Graphana y Prometheus .</li>
-    <li><strong>Omayma</strong> → Pantalla de seleccion de dificultades y variante .</li>
-    <li><strong>Ikram</strong> → Documentación.</li>
+    <li><strong>Omayma</strong> → Pantalla de selección de dificultades y variante .</li>
+    <li><strong>Ikram</strong> → Creación de historial personal con estadísticas personales.</li>
     <li><strong>Enol</strong> → Mirar la presentación(powerPoint).</li>
     <li><strong>Luis</strong> → Mejorar la apariencia del readme y documentacion tests de carga .</li>
 </ul>
