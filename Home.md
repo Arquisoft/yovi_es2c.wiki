@@ -1,9 +1,9 @@
-<h1 align="center">YOVI ARENA</h1>
+![alt](url)<h1 align="center">YOVI ARENA</h1>
 
 <p align="center">
   Conecta los tres lados, domina la IA y lleva tu estrategia al límite.
   YOVI ARENA es un duelo rápido, visual y competitivo.
-</p>
+</p>![alt](url)
 
 <p align="center">
   <img src="assets/tri-billiard.svg" alt="YOVI Arena" width="360">
