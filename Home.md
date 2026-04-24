@@ -1,21 +1,40 @@
-<h1 align="center">YOVI ARENA</h1> 
-<p align="center"> Conecta los tres lados, domina la IA y lleva tu estrategia al límite. YOVI ARENA es un duelo rápido, visual y competitivo. </p>
-![alt](Foto-yovi.png)
-<p align="center"> <img src="assets/tri-billiard.svg" alt="YOVI Arena" width="360"> </p> 
-<p align="center"> Esta wiki reúne el estado del proyecto, las decisiones técnicas, las actas y el conocimiento clave del desarrollo. </p> 
---- 
-## Accesos rápidos 
-- [Guía rápida](#guía-rápida) 
-- [Arquitectura](#arquitectura) 
-- [Reuniones](#reuniones) 
-- [Glosario](#glosario) 
---- 
-## Guía rápida 
-1. Clona el repo y abre el proyecto. 
-2. Arranca el backend (gamey) en modo server. 
-3. Arranca el frontend (webapp) con Vite. 
+<h1 align="center">YOVI ARENA</h1>
 
-Comandos de referencia: 
+<p align="center">
+  Conecta los tres lados, domina la IA y lleva tu estrategia al límite.
+  YOVI ARENA es un duelo rápido, visual y competitivo.
+</p>
+
+<p align="center">
+  <img src="Foto-yovi.png" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/tri-billiard.svg" alt="YOVI Arena" width="360">
+</p>
+
+<p align="center">
+  Esta wiki reúne el estado del proyecto, las decisiones técnicas, las actas y el conocimiento clave del desarrollo.
+</p>
+
+---
+
+## Accesos rápidos
+
+- [Guía rápida](#guía-rápida)
+- [Arquitectura](#arquitectura)
+- [Reuniones](#reuniones)
+- [Glosario](#glosario)
+
+---
+
+## Guía rápida
+
+1. Clona el repo y abre el proyecto.
+2. Arranca el backend (gamey) en modo server.
+3. Arranca el frontend (webapp) con Vite.
+
+Comandos de referencia:
 
 ```bash
 # Backend
