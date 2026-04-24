@@ -50,3 +50,22 @@ Frontend: Vite + React + MUI.
 Backend: Rust (Gamey) con API HTTP para movimientos y bots.
 Usuarios: servicio Node para gestión de usuarios y resultados.
 BD: MongoDB (historial y métricas).
+
+
+
+<html><head></head><body>
+Desarrollador | Correo (UO)
+-- | --
+Ikram El Mabrouk Morhnane | UO301848@uniovi.es
+Omayma El Imami Gaada | UO300838@uniovi.es
+Richard Robin Roque del Río | UO302698@uniovi.es
+Enol Ruiz Barcala | UO300619@uniovi.es
+Luis José Remuñán Ovies | UO299630@uniovi.es
+
+</body></html>| Desarrollador               | Correo (UO)                                     |
+| --------------------------- | ----------------------------------------------- |
+| Ikram El Mabrouk Morhnane   | [[UO301848@uniovi.es](mailto:UO301848@uniovi.es)](mailto:UO301848@uniovi.es) |
+| Omayma El Imami Gaada       | [[UO300838@uniovi.es](mailto:UO300838@uniovi.es)](mailto:UO300838@uniovi.es) |
+| Richard Robin Roque del Río | [[UO302698@uniovi.es](mailto:UO302698@uniovi.es)](mailto:UO302698@uniovi.es) |
+| Enol Ruiz Barcala           | [[UO300619@uniovi.es](mailto:UO300619@uniovi.es)](mailto:UO300619@uniovi.es) |
+| Luis José Remuñán Ovies     | [[UO299630@uniovi.es](mailto:UO299630@uniovi.es)](mailto:UO299630@uniovi.es) |
