@@ -46,3 +46,10 @@ cd webapp
 npm run dev
 
 
+
+
+Arquitectura
+Frontend: Vite + React + MUI.
+Backend: Rust (Gamey) con API HTTP para movimientos y bots.
+Usuarios: servicio Node para gestión de usuarios y resultados.
+BD: MongoDB (historial y métricas).
