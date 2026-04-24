@@ -10,10 +10,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/tri-billiard.svg" alt="YOVI Arena" width="360">
-</p>
-
-<p align="center">
   Esta wiki reúne el estado del proyecto, las decisiones técnicas, las actas y el conocimiento clave del desarrollo.
 </p>
 
